@@ -7,15 +7,15 @@ targets:
     platform: iOS
     deploymentTarget: "17.0"
     sources:
-      - path: ios
-        excludes:
-          - Info.plist
+      - path: AppDelegate.swift
+      - path: LocalFragmentProxy.swift
+      - path: ViewController.swift
     resources:
-      - path: web/index.html
-      - path: web/manifest.json
-      - path: inject/stealth_boost.js
+      - path: index.html
+      - path: manifest.json
+      - path: stealth_boost.js
     settings:
       base:
-        INFOPLIST_FILE: ios/Info.plist
+        INFOPLIST_FILE: Info.plist
         PRODUCT_BUNDLE_IDENTIFIER: com.bober.vipbrowser
         CODE_SIGNING_ALLOWED: "NO"

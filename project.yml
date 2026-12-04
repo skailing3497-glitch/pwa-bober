@@ -1,0 +1,21 @@
+name: PWABober
+options:
+  bundleIdPrefix: com.bober
+targets:
+  PWABober:
+    type: application
+    platform: iOS
+    deploymentTarget: "17.0"
+    sources:
+      - path: ios
+        excludes:
+          - Info.plist
+    resources:
+      - path: web/index.html
+      - path: web/manifest.json
+      - path: inject/stealth_boost.js
+    settings:
+      base:
+        INFOPLIST_FILE: ios/Info.plist
+        PRODUCT_BUNDLE_IDENTIFIER: com.bober.vipbrowser
+        CODE_SIGNING_ALLOWED: "NO"

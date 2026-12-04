@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>PWA BOBER</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#000;color:#fff;font-family:-apple-system,sans-serif;padding:20px}.card{background:#0a0a0a;border:1px solid #1f2937;border-radius:18px;padding:16px;margin-bottom:14px}.btn{display:block;padding:14px;border-radius:12px;text-align:center;color:#fff;text-decoration:none;font-weight:700;margin-top:10px}input{width:100%;padding:12px;border-radius:12px;border:1px solid #374151;background:#111827;color:#fff;font-size:16px}</style></head>
+<body>
+<h2 style="margin:0 0 15px">PWA <span style="color:#38bdf8">BOBER</span></h2>
+<div class="card"><input id="u" placeholder="дрес или поиск..." onkeydown="if(event.key==='Enter')location.href=this.value.startsWith('http')?this.value:'https://google.com"></div>
+<div class="card"><div style="color:#9ca3af;font-size:12px">инг вышки</div><div id="p" style="font-size:28px;font-weight:800;color:#10b981">-- мс</div></div>
+<a class="btn" style="background:#dc2626" href="https://youtube.com">YouTube NoAds</a>
+<a class="btn" style="background:#0284c7" href="https://telegram.org">Telegram Web</a>
+<a class="btn" style="background:#1f2937" href="tel:*3001%2312345%23*">астоты LTE</a>
+<script>setInterval(async()=>{const t=performance.now();try{await fetch('https://gstatic.com',{mode:'no-cors',cache:'no-store'});document.getElementById('p').innerText=Math.round(performance.now()-t)+' мс'}catch(e){document.getElementById('p').innerText='OFF'}},4000)</script>
+</body></html>
